@@ -2,6 +2,6 @@
   "dialect": "postgresql",
   "schema": "./src/db/schema.ts",
   "dbCredentials": {
-    "url": "postgresql://kanna:0NVlmznq5TYUXAsTL7M0Paw2HOKozEdJ@dpg-dcha4cegekts738vi94g-a/trading_2yl9"
+    "url": "postgresql://hari:oSoTm4Hva8Cu76enDn98c38DsFjr3TRz@dpg-dcl1euflot8c73d1f37g-a/trading_azsk"
   }
 }
